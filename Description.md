@@ -32,4 +32,4 @@ Administrator can:<br>
 
 Operator can:<br>
 1. Mark users on photo<br>
-2. Operator also can help with any type of problems with photo<br>
+2. Approve linking requests<br>
