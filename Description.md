@@ -3,7 +3,8 @@ This web-project is about provide service to store and analyze running events in
 ## Who can use this?
 This project is open for everybody who has internet connection, but you must sign up if you want to use this project, 
 we have four main roles - Photographer, Runner, Admin, Operator.For users available only Photographer and Runner,  you will choose your role during registration.
-### Runner use-case
+### What's next?
+
 Runner can: <br>
 1. Register <br>
 2. Saw race result<br>
