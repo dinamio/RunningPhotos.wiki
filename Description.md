@@ -1,4 +1,4 @@
-# Possibilities
+# About
 This web-project is about provide service to store and analyze running events in Ukraine. The second goal is to create a platform, where photographers can share their photos, and runners can easily search through these photos.
 ## Use-cases
 We have four main roles - Photographer, Runner, Admin, Operator.
