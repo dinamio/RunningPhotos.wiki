@@ -6,8 +6,8 @@ we have four main roles - Photographer, Runner, Admin, Operator.For users availa
 ## What's next?
 
 If you sign up as a Runner you can: <br>
-1. You will have your personal account<br>
-2. Search and watch photos and races<br>
+1. Search and watch photos and races<br>
+2. You will have your personal account<br>
 3. If you know you number in race, you can find exactly your photos<br>
 4. Buy photos which you liked best<br>
 5. Also you will have page with all races where you participated<br>
@@ -15,8 +15,8 @@ If you sign up as a Runner you can: <br>
 ***
 
 If you sign up as a Photographer you can:<br>
-1. You will have your personal account<br>
-2. Search and watch photos and races
+1. Search and watch photos and races<br>
+2. You will have your personal account<br>
 3. Upload your photos to server<br>
 4. Mark users on photos<br>
 5. You will have your own gallery with all your uploaded photos<br>
